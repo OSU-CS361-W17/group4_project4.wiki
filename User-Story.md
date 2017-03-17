@@ -4,6 +4,5 @@
   
    Confirmation: The winning percentages of different difficulty level are different (The winning percentage of the hard model is much higher than easy mode's apparently. And Abby looks happier than before.
 
-2) Card
 
    
