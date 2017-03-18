@@ -10,3 +10,7 @@
    Conversation: If I hit the enemy ship, I get to shoot again without the computer firing back.
 
    Confirmation: The enemy has the same number of shots fired, designated by the marks on my board (that I can count), and I have the chance to fire again.
+
+
+
+![](https://cdn.discordapp.com/attachments/280771721693364225/292782754653798411/unknown.png)
