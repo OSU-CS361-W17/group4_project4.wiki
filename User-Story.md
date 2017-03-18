@@ -5,8 +5,8 @@
    Confirmation: The winning percentages of different difficulty level are different (The winning percentage of the hard model is much higher than easy mode's apparently. And Abby looks happier than before.
 
 
- 2) Card: As a user, I want to add more variety of ships so that it makes game more variety. Conversation： Adding some civilian ships (Clipper whose size is 3 and Dinghy whose size is 1 ship instead of Cruiser and Destroyer ship types from the military ships) can make the game funnier. Confirmation: There are no ships called Cruiser and Destroyer and have ships called Clipper whose size is 3 and Dinghy whose size is 1 ship
+2) Card: As a user, I want to have a chance to fire again if I successfully hit the enemy, before the enemy has a   chance to fire back at me. 
 
-3) Card: As a user, I want to make civilian ships have different features from others' so that the game would not be unattractive. Conversation: Civilian ships would sink after taking only 1 hit regardless of their size. Confirmation: Civilian sunk when they got one shot during the games.
+Conversation: If I hit the enemy ship, I get to shoot again without the computer firing back.
 
-4) Card: As a user, I want to give the Battleship and Submarine ship types a stealth capability that allows them to evade scans so that it feels true from games. Conversation: the Battleship and Submarine ship would not be found by scanning. Thus, players have to find them by themselves. Confirmation: Scan can not find the Battleship and Submarine ship during the game. They were found by fires.
+Confirmation: The enemy has the same number of shots fired, designated by the marks on my board (that I can count), and I have the chance to fire again.
