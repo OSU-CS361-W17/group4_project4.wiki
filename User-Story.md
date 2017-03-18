@@ -7,6 +7,6 @@
 
 2) Card: As a user, I want to have a chance to fire again if I successfully hit the enemy, before the enemy has a   chance to fire back at me. 
 
-Conversation: If I hit the enemy ship, I get to shoot again without the computer firing back.
+   Conversation: If I hit the enemy ship, I get to shoot again without the computer firing back.
 
-Confirmation: The enemy has the same number of shots fired, designated by the marks on my board (that I can count), and I have the chance to fire again.
+   Confirmation: The enemy has the same number of shots fired, designated by the marks on my board (that I can count), and I have the chance to fire again.
